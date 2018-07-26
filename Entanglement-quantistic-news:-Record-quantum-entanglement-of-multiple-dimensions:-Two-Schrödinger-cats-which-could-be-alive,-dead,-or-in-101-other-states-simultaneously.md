@@ -17,3 +17,6 @@ Instead of entangling many particles with a set of bundled objects in which they
 “This large quantum entanglement offers quantum information, as this is an easier way to get high entanglement with a few particles,” says Marcus Huber, UAB researcher.
 
 It is clear That the entanglement and the high size are accessible, in this way will find Themselves in a series of spatial operations.
+
+_References_
+https://www.focusnature.org/entanglement-quantistic-news-record-quantum-entanglement-of-multiple-dimensions-two-schrodinger-cats-which-could-be-alive-dead-or-in-101-other-states-simultaneously-2/
